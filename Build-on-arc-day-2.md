@@ -1,11 +1,16 @@
 🚀 Day 02 - HelloArc
+
 Objective
+
 Deploy my first smart contract on Arc Testnet.
 
 Smart Contract
+
 HelloArc.sol
 
+
 Features
+
 Public string variable
 First Solidity deployment
 Deployment
