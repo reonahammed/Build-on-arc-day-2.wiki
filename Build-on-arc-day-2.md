@@ -1,6 +1,6 @@
 🚀 Day 02 - HelloArc
 
-Objective
+Objective:
 
 Deploy my first smart contract on Arc Testnet.
 
@@ -9,7 +9,7 @@ Smart Contract
 HelloArc.sol
 
 
-Features
+Features:
 
 Public string variable
 
@@ -26,7 +26,7 @@ Builder: reon1122
 Explorer
 Transaction deployed successfully on Arc Testnet Explorer.
 
-Skills Learned
+Skills Learned:
 
 Solidity basics
 
